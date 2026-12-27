@@ -13,4 +13,4 @@ Bursa Uludağ Üniversitesi'nde 1. sınıf bilgisayar mühendisliği öğrencisi
 
 ## Bana ulaşmak isterseniz ;
 - Gmail hesabım: furkansari0708@gmail.com
-- linkedlin hesabım : https://www.linkedin.com/in/furkan-sarı-641473446/ 
+- Linkedln hesabım : https://www.linkedin.com/in/furkan-sarı-641473446/ 
