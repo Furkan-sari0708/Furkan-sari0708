@@ -11,5 +11,6 @@ Bursa Uludağ Üniversitesi'nde 1. sınıf bilgisayar mühendisliği öğrencisi
 - VS Code
 - Live Server
 
-## 🎯 Bu dönemki hedefim
-Her gün en az 1 commit atarak düzenli öğrenmek.
+## Bana ulaşmak isterseniz ;
+- Gmail hesabım: furkansari0708@gmail.com
+- linkedlin hesabım : https://www.linkedin.com/in/furkan-sarı-641473446/ 
