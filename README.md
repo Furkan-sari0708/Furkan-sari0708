@@ -1,16 +1,15 @@
-## Hi there 👋
+# Merhaba, ben Furkan 👋
 
-<!--
-**Furkan-sari0708/Furkan-sari0708** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Bursa Uludağ Üniversitesi'nde 1. sınıf bilgisayar mühendisliği öğrencisiyim.
 
-Here are some ideas to get you started:
+## 📚 Şu an öğrendiklerim
+- JavaScript
+- Algoritma
+- Git ve GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Kullandığım araçlar
+- VS Code
+- Live Server
+
+## 🎯 Bu dönemki hedefim
+Her gün en az 1 commit atarak düzenli öğrenmek.
